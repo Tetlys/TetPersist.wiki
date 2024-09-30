@@ -18,17 +18,16 @@ This page outlines the development plan for **Tet_persist** and upcoming feature
 ### Phase 1: Initial Release with Bluefor Persistence
 - **Objective**: Complete and release the initial version with full support for saving and loading Bluefor units, vehicles, and equipment.
 - **Focus**: Ensure reliable persistence for Bluefor side assets between game sessions.
-- **Status**: In Development
+- **Status**: In Testing
 
 ### Phase 2: OPFOR Zeus Integration
 - **Objective**: Add the ability to save and load OPFOR enemy units placed by Zeus.
 - **Focus**: Allow administrators to manage OPFOR units, vehicles, and equipment using Zeus, similar to Bluefor.
-- **Status**: Planned
-
+- **Status**: In Development
 ### Phase 3: OPFOR Pre-Placed Object Integration
 - **Objective**: Enable the system to persist OPFOR units and objects pre-placed in the mission editor.
 - **Focus**: Extend the persistence system to support enemy units and vehicles that are not placed via Zeus.
-- **Status**: Planned
+- **Status**: In Development
 
 ---
 
